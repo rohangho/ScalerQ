@@ -24,7 +24,7 @@ object Leetcode224 {
                 output =  solveStack(myStack)
                 break
             }
-            else if(stoCharArray[i].equals(')')) {
+            else if(stoCharArray[i] == ')') {
                 i++
                 var string = ""
                 while (myStack.peek()!='(')

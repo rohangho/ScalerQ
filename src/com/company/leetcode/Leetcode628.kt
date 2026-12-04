@@ -26,7 +26,8 @@ object Leetcode628 {
         }
 
         return if(noOfNegative>=2) {
-            max((sortedNums[0]*sortedNums[1]*sortedNums[sortedNums.size-1]),(sortedNums[sortedNums.size-1] * sortedNums[sortedNums.size-2] * sortedNums[sortedNums.size-3]))
+            max((sortedNums[0]*sortedNums[1]*sortedNums[sortedNums.size-1]),(sortedNums[sortedNums.size-1] *
+                    sortedNums[sortedNums.size-2] * sortedNums[sortedNums.size-3]))
         } else {
             sortedNums[sortedNums.size-1] * sortedNums[sortedNums.size-2] * sortedNums[sortedNums.size-3]
         }
