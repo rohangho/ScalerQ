@@ -22,7 +22,7 @@ object leetcode496 {
 
         var stack  = Stack<Int>()
         for(i in nums2.indices) {
-            if(stack.isEmpty && map.contains(nums2[i]))
+            if(stack.isEmpty() && map.contains(nums2[i]))
                 stack.push(nums2[i])
             else if( stack.isNotEmpty())
             {
